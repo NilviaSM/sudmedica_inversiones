@@ -1,206 +1,367 @@
 <div id="popup_onload" class="popup">
-    <div class="popup-content" role="dialog" aria-modal="true">
 
-        <button id="popup_onload_btn_close" class="close" aria-label="Cerrar">
+    <div class="popup-content"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="popup_aviso_titulo">
+
+        <button id="popup_onload_btn_close"
+                type="button"
+                class="close"
+                aria-label="Cerrar">
             &times;
         </button>
 
-        <img src="{{ asset('img/popup.jpeg') }}"
-             alt="Junta de Accionistas"
-             class="popup-img">
+        <div class="popup-header">
+
+            <span class="popup-company">
+                SUDMEDICA S.A.
+            </span>
+
+            <h2 id="popup_aviso_titulo">
+                AVISO A LOS ACCIONISTAS
+            </h2>
+
+            <p>
+                Derecho preferente de suscripción de acciones
+            </p>
+
+        </div>
+
+        <div class="popup-body">
+
+            <p>
+                Por acuerdo adoptado en Junta Extraordinaria de
+                Accionistas de la sociedad SUDMEDICA S.A., realizada con
+                fecha 10 de noviembre de 2026, con asistencia de Notario
+                y reducida a escritura pública con fecha 11 de noviembre
+                de 2026 ante el Notario interino de la Cuadragésima
+                Tercera Notaría de Santiago, señor Mauricio Reinoso
+                Cifuentes, repertorio N°25.845/2026, y cuyo Extracto fue
+                publicado en el Diario Oficial el día 19 de noviembre de
+                2026, se acordó aumentar el capital de la sociedad con
+                emisión de 3.698 nuevas acciones nominativas, de una misma
+                y única serie y sin valor nominal, con lo cual de
+                conformidad a lo previsto en el artículo octavo
+                transitorio de los estatutos y lo previsto a este respecto
+                en el inciso final del artículo 25° de la Ley 18.046,
+                sobre sociedades anónimas, corresponde oír a los
+                accionistas dentro del plazo legal para que puedan ejercer
+                su derecho preferente de suscripción y pago de acciones,
+                debiendo comunicarse públicamente el derecho que les
+                asiste en cuanto a si se reservan su derecho para suscribir
+                preferentemente esas nuevas acciones dentro del plazo
+                legal, o en su defecto renuncian expresamente a dicho
+                derecho dejando en mano del directorio de la sociedad la
+                colocación en el mercado de esas nuevas acciones
+            </p>
+
+        </div>
 
         <div class="popup-actions">
-            <a href="{{ route('citacionJOA052026') }}" class="btn btn-overlay">
+
+            <a href="{{ asset('documents/Citacion JEA 23122026.pdf') }}"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="popup-btn popup-btn-primary">
+
+                <i class="fa-solid fa-file-pdf"></i>
+
+                VER CITACIÓN JEA
+
+            </a>
+
+            <a href="{{ asset('documents/Citacion JEA 23122026.pdf') }}"
+               download="Citacion JEA 23122026.pdf"
+               class="popup-btn popup-btn-secondary">
+
+                <i class="fa-solid fa-download"></i>
+
                 DESCARGAR CITACIÓN
+
             </a>
 
-            <a href="{{ route('poderJOA16052026') }}" class="btn btn-overlay-2">
-                DESCARGAR PODER JOA
-            </a>
+        </div>
 
-            <a href="{{ route('documentos') }}" class="btn btn-overlay btn-postulantes">
-                POSTULANTES DIRECTORIO
-            </a>
+        <div class="popup-footer">
+            SUDMEDICA S.A.
         </div>
 
     </div>
+
 </div>
 
 <style>
-.popup {
-    display: none;
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    background: rgba(0, 0, 0, 0.6);
-    align-items: center;
-    justify-content: center;
-    padding: 20px 12px;
-}
-
-#popup_onload .popup-content {
-    position: relative;
-    width: min(92vw, 520px);
-    height: min(90vh, 650px);
-    background: #ffffff;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
-}
-
-#popup_onload .popup-img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-    z-index: 1;
-}
-
-#popup_onload .close {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    z-index: 10001;
-    width: 38px;
-    height: 38px;
-    border: none;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.95);
-    color: #000000;
-    font-size: 26px;
-    line-height: 1;
-    cursor: pointer;
-}
-
-#popup_onload .popup-actions {
-    position: absolute !important;
-    left: 0 !important;
-    right: 0 !important;
-    bottom: 145px !important;
-    z-index: 9999 !important;
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 10px !important;
-    width: 100% !important;
-    padding: 0 38px !important;
-}
-
-#popup_onload .popup-actions a,
-#popup_onload .popup-actions .btn,
-#popup_onload .btn-overlay,
-#popup_onload .btn-overlay-2,
-#popup_onload .btn-postulantes {
-    position: relative !important;
-    top: auto !important;
-    right: auto !important;
-    bottom: auto !important;
-    left: auto !important;
-    transform: none !important;
-    margin: 0 !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: 100% !important;
-    min-height: 46px !important;
-    background: #8DC63F !important;
-    color: #ffffff !important;
-    border: none !important;
-    border-radius: 8px !important;
-    font-size: 13px !important;
-    font-weight: 700 !important;
-    text-align: center !important;
-    text-decoration: none !important;
-    z-index: 10000 !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22) !important;
-}
-
-/* MOBILE */
-@media screen and (max-width: 768px) {
 
     #popup_onload {
-        padding: 12px !important;
-        align-items: center !important;
-        justify-content: center !important;
-        overflow-y: auto !important;
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        background: rgba(0, 0, 0, 0.65);
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        box-sizing: border-box;
+        font-family: 'Lato', sans-serif;
+    }
+
+    body.popup-open {
+        overflow: hidden;
     }
 
     #popup_onload .popup-content {
-        width: 94vw !important;
-        max-width: 420px !important;
-        height: auto !important;
-        max-height: 92vh !important;
-        background: #ffffff !important;
-        border-radius: 14px !important;
-        overflow-y: auto !important;
+        position: relative;
+        width: 100%;
+        max-width: 850px;
+        max-height: 92vh;
+        background: #ffffff;
+        border-radius: 12px;
+        overflow-y: auto;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+        box-sizing: border-box;
     }
 
-    #popup_onload .popup-img {
-        position: relative !important;
-        inset: auto !important;
-        width: 100% !important;
-        height: auto !important;
-        object-fit: contain !important;
-        object-position: center !important;
-        display: block !important;
-        z-index: 1 !important;
+    /* Encabezado */
+
+    #popup_onload .popup-header {
+        background-color: #114071;
+        color: #ffffff;
+        padding: 30px 45px;
+        text-align: center;
+        border-bottom: 5px solid #8DC63F;
     }
 
-    #popup_onload .popup-actions {
-        position: relative !important;
-        left: auto !important;
-        right: auto !important;
-        bottom: auto !important;
-        z-index: 9999 !important;
-        padding: 16px 18px 22px !important;
-        gap: 10px !important;
+    #popup_onload .popup-company {
+        display: block;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 3px;
+        margin-bottom: 12px;
+        color: #ffffff;
     }
 
-    #popup_onload .popup-actions a,
-    #popup_onload .popup-actions .btn,
-    #popup_onload .btn-overlay,
-    #popup_onload .btn-overlay-2,
-    #popup_onload .btn-postulantes {
-        min-height: 44px !important;
-        font-size: 12px !important;
-        padding: 9px 8px !important;
-        border-radius: 10px !important;
+    #popup_onload .popup-header h2 {
+        font-size: 28px;
+        font-weight: 900;
+        margin: 0 0 10px;
+        color: #ffffff;
+        line-height: 1.3;
     }
+
+    #popup_onload .popup-header p {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.5;
+        color: #ffffff;
+        margin: 0;
+    }
+
+    /* Botón de cierre */
 
     #popup_onload .close {
-        top: 10px !important;
-        right: 10px !important;
-        width: 34px !important;
-        height: 34px !important;
-        font-size: 24px !important;
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        z-index: 100001;
+        width: 36px;
+        height: 36px;
+        border: none;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.95);
+        color: #114071;
+        font-size: 28px;
+        font-weight: 400;
+        line-height: 1;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background 0.2s ease;
     }
-}
 
-/* CELULARES ANGOSTOS */
-@media screen and (max-width: 390px) {
-
-    #popup_onload .popup-content {
-        width: 94vw !important;
-        max-height: 92vh !important;
+    #popup_onload .close:hover {
+        background: #e5e5e5;
     }
+
+    /* Contenido del comunicado */
+
+    #popup_onload .popup-body {
+        padding: 28px 40px 15px;
+        background-color: #ffffff;
+    }
+
+    #popup_onload .popup-body p {
+        margin: 0;
+        color: #333333;
+        font-size: 16px;
+        line-height: 1.8;
+        font-weight: 400;
+        text-align: justify;
+    }
+
+    /* Botones */
 
     #popup_onload .popup-actions {
-        padding: 14px 16px 20px !important;
-        gap: 8px !important;
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 40px 30px;
     }
 
-    #popup_onload .popup-actions a,
-    #popup_onload .popup-actions .btn,
-    #popup_onload .btn-overlay,
-    #popup_onload .btn-overlay-2,
-    #popup_onload .btn-postulantes {
-        min-height: 40px !important;
-        font-size: 11px !important;
-        padding: 8px 6px !important;
+    #popup_onload .popup-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 48px;
+        padding: 12px 25px;
+        border-radius: 7px;
+        font-size: 14px;
+        font-weight: 700;
+        text-align: center;
+        text-decoration: none;
+        box-sizing: border-box;
+        transition: background 0.2s ease;
     }
-}
+
+    #popup_onload .popup-btn-primary {
+        background-color: #8DC63F;
+        color: #16354f;
+        border: 2px solid #8DC63F;
+    }
+
+    #popup_onload .popup-btn-primary:hover {
+        background-color: #7bb02f;
+        border-color: #7bb02f;
+    }
+
+    #popup_onload .popup-btn-secondary {
+        background-color: #114071;
+        color: #ffffff;
+        border: 2px solid #114071;
+    }
+
+    #popup_onload .popup-btn-secondary:hover {
+        background-color: #0c3057;
+        border-color: #0c3057;
+    }
+
+    #popup_onload .popup-btn i {
+        font-size: 17px;
+    }
+
+    /* Pie del comunicado */
+
+    #popup_onload .popup-footer {
+        background-color: #f3f5f7;
+        border-top: 1px solid #e0e4e8;
+        padding: 15px;
+        color: #114071;
+        text-align: center;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+
+    /* Dispositivos móviles */
+
+    @media screen and (max-width: 768px) {
+
+        #popup_onload {
+            padding: 12px;
+        }
+
+        #popup_onload .popup-content {
+            max-width: 100%;
+            max-height: 94vh;
+            border-radius: 10px;
+        }
+
+        #popup_onload .popup-header {
+            padding: 25px 35px;
+        }
+
+        #popup_onload .popup-company {
+            font-size: 12px;
+        }
+
+        #popup_onload .popup-header h2 {
+            font-size: 22px;
+        }
+
+        #popup_onload .popup-header p {
+            font-size: 14px;
+        }
+
+        #popup_onload .popup-body {
+            padding: 22px 20px 10px;
+        }
+
+        #popup_onload .popup-body p {
+            font-size: 14px;
+            line-height: 1.7;
+            text-align: left;
+        }
+
+        #popup_onload .popup-actions {
+            flex-direction: column;
+            padding: 18px 20px 25px;
+            gap: 10px;
+        }
+
+        #popup_onload .popup-btn {
+            width: 100%;
+            font-size: 13px;
+            min-height: 45px;
+        }
+
+        #popup_onload .close {
+            width: 32px;
+            height: 32px;
+            top: 8px;
+            right: 8px;
+            font-size: 24px;
+        }
+
+    }
+
 </style>
+
+<script>
+
+    (function () {
+
+        const storageKey = 'sudmedica_aviso_jea_23122026';
+        const popup = document.getElementById('popup_onload');
+
+        if (!popup) {
+            return;
+        }
+
+        try {
+
+            // Mostrar el aviso una sola vez por sesión de pestaña.
+
+            if (sessionStorage.getItem(storageKey) === 'true') {
+
+                popup.remove();
+                return;
+
+            }
+
+            sessionStorage.setItem(storageKey, 'true');
+
+        } catch (error) {
+
+            // Si el navegador bloquea sessionStorage,
+            // el popup se mostrará normalmente.
+
+        }
+
+    })();
+
+</script>
