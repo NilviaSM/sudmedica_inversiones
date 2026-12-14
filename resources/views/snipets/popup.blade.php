@@ -67,7 +67,11 @@
 
                 <i class="fa-solid fa-file-pdf"></i>
 
-                VER CITACIÓN JEA
+                <span>
+                    VER CITACIÓN
+                    <br>
+                    JEA DEL 23.12.2026
+                </span>
 
             </a>
 
@@ -77,7 +81,11 @@
 
                 <i class="fa-solid fa-download"></i>
 
-                DESCARGAR CITACIÓN
+                <span>
+                    DESCARGAR CITACIÓN
+                    <br>
+                    JEA DEL 23.12.2026
+                </span>
 
             </a>
 
