@@ -58,36 +58,100 @@
 
         </div>
 
-        <div class="popup-actions">
+        {{-- Documentos disponibles --}}
 
-            <a href="{{ asset('documents/Citacion JEA 23122026.pdf') }}"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="popup-btn popup-btn-primary">
+        <div class="popup-documentos">
 
-                <i class="fa-solid fa-file-pdf"></i>
+            <h3 class="popup-documentos-titulo">
+                DOCUMENTOS DISPONIBLES
+            </h3>
 
-                <span>
-                    VER CITACIÓN
-                    <br>
-                    JEA DEL 23.12.2026
-                </span>
+            {{-- Citación JEA 23.12.2026 --}}
 
-            </a>
+            <div class="popup-documento">
 
-            <a href="{{ asset('documents/Citacion JEA 23122026.pdf') }}"
-               download="Citacion JEA 23122026.pdf"
-               class="popup-btn popup-btn-secondary">
+                <h4 class="popup-documento-titulo">
+                    Citación Junta Extraordinaria de Accionistas
+                    - 23.12.2026
+                </h4>
 
-                <i class="fa-solid fa-download"></i>
+                <div class="popup-actions">
 
-                <span>
-                    DESCARGAR CITACIÓN
-                    <br>
-                    JEA DEL 23.12.2026
-                </span>
+                    <a href="{{ asset('documents/Citacion JEA 23122026.pdf') }}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="popup-btn popup-btn-primary">
 
-            </a>
+                        <i class="fa-solid fa-file-pdf"></i>
+
+                        <span>
+                            VER CITACIÓN
+                            <br>
+                            JEA DEL 23.12.2026
+                        </span>
+
+                    </a>
+
+                    <a href="{{ asset('documents/Citacion JEA 23122026.pdf') }}"
+                       download="Citacion JEA 23122026.pdf"
+                       class="popup-btn popup-btn-secondary">
+
+                        <i class="fa-solid fa-download"></i>
+
+                        <span>
+                            DESCARGAR CITACIÓN
+                            <br>
+                            JEA DEL 23.12.2026
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            {{-- Extracto de publicación --}}
+
+            <div class="popup-documento">
+
+                <h4 class="popup-documento-titulo">
+                    Extracto de publicación de citación a accionistas
+                </h4>
+
+                <div class="popup-actions">
+
+                    <a href="{{ asset('documents/Extracto_Publicación_citacion_accionista.pdf') }}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="popup-btn popup-btn-primary">
+
+                        <i class="fa-solid fa-file-pdf"></i>
+
+                        <span>
+                            VER EXTRACTO
+                            <br>
+                            PUBLICACIÓN CITACIÓN
+                        </span>
+
+                    </a>
+
+                    <a href="{{ asset('documents/Extracto_Publicación_citacion_accionista.pdf') }}"
+                       download="Extracto_Publicación_citacion_accionista.pdf"
+                       class="popup-btn popup-btn-secondary">
+
+                        <i class="fa-solid fa-download"></i>
+
+                        <span>
+                            DESCARGAR EXTRACTO
+                            <br>
+                            PUBLICACIÓN CITACIÓN
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
 
         </div>
 
@@ -100,6 +164,8 @@
 </div>
 
 <style>
+
+    /* Contenedor principal del popup */
 
     #popup_onload {
         display: none;
@@ -195,7 +261,7 @@
     /* Contenido del comunicado */
 
     #popup_onload .popup-body {
-        padding: 28px 40px 15px;
+        padding: 28px 40px 25px;
         background-color: #ffffff;
     }
 
@@ -208,16 +274,53 @@
         text-align: justify;
     }
 
-    /* Botones */
+    /* Sección de documentos */
+
+    #popup_onload .popup-documentos {
+        padding: 22px 40px 30px;
+        background-color: #f8f9fa;
+        border-top: 1px solid #e0e4e8;
+    }
+
+    #popup_onload .popup-documentos-titulo {
+        color: #114071;
+        font-size: 16px;
+        font-weight: 900;
+        text-align: center;
+        letter-spacing: 1.2px;
+        margin: 0 0 18px;
+    }
+
+    #popup_onload .popup-documento {
+        background-color: #ffffff;
+        border: 1px solid #e0e4e8;
+        border-radius: 8px;
+        padding: 18px;
+        margin-bottom: 15px;
+    }
+
+    #popup_onload .popup-documento:last-child {
+        margin-bottom: 0;
+    }
+
+    #popup_onload .popup-documento-titulo {
+        color: #114071;
+        font-size: 15px;
+        font-weight: 700;
+        text-align: center;
+        line-height: 1.5;
+        margin: 0 0 15px;
+    }
+
+    /* Botones de documentos */
 
     #popup_onload .popup-actions {
         position: relative;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: stretch;
         gap: 15px;
-        padding: 20px 40px 30px;
+        padding: 0;
     }
 
     #popup_onload .popup-btn {
@@ -225,15 +328,21 @@
         align-items: center;
         justify-content: center;
         gap: 10px;
-        min-height: 48px;
-        padding: 12px 25px;
+        min-height: 55px;
+        width: 100%;
+        padding: 12px 15px;
         border-radius: 7px;
-        font-size: 14px;
+        font-size: 13px;
         font-weight: 700;
+        line-height: 1.5;
         text-align: center;
         text-decoration: none;
         box-sizing: border-box;
         transition: background 0.2s ease;
+    }
+
+    #popup_onload .popup-btn span {
+        text-align: center;
     }
 
     #popup_onload .popup-btn-primary {
@@ -259,7 +368,14 @@
     }
 
     #popup_onload .popup-btn i {
-        font-size: 17px;
+        font-size: 18px;
+        flex-shrink: 0;
+    }
+
+    #popup_onload .popup-btn:focus-visible,
+    #popup_onload .close:focus-visible {
+        outline: 3px solid #114071;
+        outline-offset: 3px;
     }
 
     /* Pie del comunicado */
@@ -306,7 +422,7 @@
         }
 
         #popup_onload .popup-body {
-            padding: 22px 20px 10px;
+            padding: 22px 20px;
         }
 
         #popup_onload .popup-body p {
@@ -315,16 +431,31 @@
             text-align: left;
         }
 
+        #popup_onload .popup-documentos {
+            padding: 18px 15px 22px;
+        }
+
+        #popup_onload .popup-documentos-titulo {
+            font-size: 14px;
+        }
+
+        #popup_onload .popup-documento {
+            padding: 15px;
+        }
+
+        #popup_onload .popup-documento-titulo {
+            font-size: 14px;
+        }
+
         #popup_onload .popup-actions {
-            flex-direction: column;
-            padding: 18px 20px 25px;
+            grid-template-columns: 1fr;
             gap: 10px;
         }
 
         #popup_onload .popup-btn {
             width: 100%;
-            font-size: 13px;
-            min-height: 45px;
+            font-size: 12px;
+            min-height: 48px;
         }
 
         #popup_onload .close {
@@ -343,7 +474,7 @@
 
     (function () {
 
-        const storageKey = 'sudmedica_aviso_jea_23122026';
+        const storageKey = 'sudmedica_aviso_jea_23122026_v2';
         const popup = document.getElementById('popup_onload');
 
         if (!popup) {
@@ -353,6 +484,8 @@
         try {
 
             // Mostrar el aviso una sola vez por sesión de pestaña.
+            // La versión v2 permite mostrar nuevamente el aviso
+            // a quienes visualizaron la publicación anterior.
 
             if (sessionStorage.getItem(storageKey) === 'true') {
 
