@@ -1,35 +1,52 @@
 <?php
 
+// lang/en/messages.php
+
 return [
+
     'Lenguaje' => 'Language',
     'Inicio' => 'Home',
     'Nosotros' => 'About Us',
     'Noticias' => 'News',
-    'Sustentabilidad'=>'Sustainability',
+    'Sustentabilidad' => 'Sustainability',
     'Documentos' => 'Documents',
     'Resumen' => 'Summary <br> NCG501',
     'Contacto' => 'Contact',
+
     'Carrusel_Primera_Clinica' => 'OUR FIRST CLINIC',
     'Carrusel_Empresa_Bolsa' => 'THE FIRST JUNIOR COMPANY LISTED ON THE STOCK EXCHANGE',
     'Carrusel_Exito_Acciones' => 'SUCCESS IS BUILT WITH GOOD ACTIONS',
     'Carrusel_Informacion' => 'Become a Partner, learn about our business model',
+
     'Contacto_Titulo' => 'Contact us and we will advise you',
     'Contacto_Nombre' => 'Name...',
     'Contacto_Telefono' => 'Phone...',
     'Contacto_Email' => 'Email...',
-    'Contacto_Enviar' => 'Send',
     'Contacto_Mensaje' => 'Write a message...',
+    'Contacto_Enviar' => 'Send',
     'Contacto_Enviando' => 'Sending your message, please wait...',
     'Contacto_Error' => 'Error',
     'Contacto_Confirmacion' => 'Confirmation',
     'Contacto_Whatsapp' => 'You can also contact us via Whatsapp:',
     'Contacto_Enviar_Mensaje' => 'Send message',
     'Contacto_Llamar' => 'Call',
+
+    /*
+    |--------------------------------------------------------------------------
+    | About Us
+    |--------------------------------------------------------------------------
+    */
+
     'Nosotros_Historia' => 'The creation of Sudmédica dates back to 2017, when <b>Surgeon Mauricio Cortés and Commercial Engineer César Mendoza</b> identified a growing lack of infrastructure in the health sector in regions of Chile and America. They proposed building a network of clinics, an idea they shared with <b>Industrial Civil Engineer Ian Couso</b> (with extensive experience in the real estate sector). In 2018, these three managing partners established the company <b>Sudmédica Quillota S.A.</b>',
-    'Nosotros_Directorio' => 'Directory',
+
+    'Nosotros_Directorio' => 'Board of Directors',
+
     'Nosotros_Equipo' => 'The Sudmédica team is made up of a multidisciplinary group of professionals, including industrial engineers, commercial engineers, doctors, architects, among others. The company supports its expansion through market studies that validate its ability to build in Chile and several countries in America.<br><br>
-        Although it is currently in a study and planning phase, Sudmédica has already made significant progress with the materialization of its first project in the Valparaíso region, specifically in the city of Quillota. This clinic, projected as a medium-high and high-complexity center, will have a significant impact on the region, with the goal of having the largest number of in-house doctors at the time of its opening.<br><br>A key aspect of this model is that doctors, in addition to being shareholders of the company, are owners of their offices, which were acquired by specialties. The building will have 73 medical offices, 7 operating rooms, a complete imaging infrastructure, hospitalization services, a clinical laboratory, and areas dedicated to sample collection. This innovative approach not only guarantees high-quality service but also presents an attractive opportunity for investors looking to participate in the growth of a high-potential project in the health sector.',
+
+    Although it is currently in a study and planning phase, Sudmédica has already made significant progress with the materialization of its first project in the Valparaíso region, specifically in the city of Quillota. This clinic, projected as a medium-high and high-complexity center, will have a significant impact on the region, with the goal of having the largest number of in-house doctors at the time of its opening.<br><br>A key aspect of this model is that doctors, in addition to being shareholders of the company, are owners of their offices, which were acquired by specialties. The building will have 73 medical offices, 7 operating rooms, a complete imaging infrastructure, hospitalization services, a clinical laboratory, and areas dedicated to sample collection. This innovative approach not only guarantees high-quality service but also presents an attractive opportunity for investors looking to participate in the growth of a high-potential project in the health sector.',
+
     'Nosotros_Edificio' => 'The SUDMÉDICA clinical building located in Quillota considered in its construction 73 medical offices (consultation rooms), 7 operating rooms, spaces for imaging services that will include an MRI scanner, X-rays, mammography, computed axial tomography (CAT), and 4 ultrasound machines. In addition, it will have 40 hospitalization beds, areas for sample collection, and its own clinical laboratory, which will allow timely diagnoses and effective treatments. All this in a modern facility designed to meet the health needs of the community with state-of-the-art technology.',
+
     'Nosotros_Edificio_Detalles' => [
         '6-story building.',
         'Doctors and health professionals from various specialties own their offices.',
@@ -38,36 +55,105 @@ return [
         'All our professionals in the area are registered with the Superintendency of Health.',
         'High-quality standards.',
     ],
-    'Directorio_Card_Angel_Ocupation' => 'PRESIDENT',
-    'Directorio_Card_Angel_Description' => 'Andritz Certified Site Manager, Andritz Global Site Operations (GSO), Austria. Certificate Project Management Professional (PMP N°1930249), Project Management Institute. Master in Business Management, Universidad Adolfo Ibañez, Chile. Mechanical Engineer, Universidad Nacional Experimental Politécnica Antonio José de Sucre, Venezuela. Experience in Project and Contract Management for Transnational Companies (Andritz Chile ltda, Tractebel Engineering Chile S.A., among others), in the Renewable Energy Generation industry in Venezuela, Brazil, and Chile. Director of Constructora Red Médica SpA.',
-    'Directorio_Card_Gerson_Ocupation' => 'DIRECTOR',
-    'Directorio_Card_Gerson_Description' => 'Medical Doctor from the University of Chile, specialized under Law 16.744, with experience in emergency services, outpatient clinics, occupational medicine, and elderly care. Skill',
-    'Directorio_Card_Fernando_Ocupation' => 'DIRECTOR',
-    'Directorio_Card_Fernando_Description' => 'Chemical Civil Engineer from Pontificia Universidad Católica de Valparaíso and Master of Business Administration from Universidad Adolfo Ibañez. He has developed his professional career in large-scale copper mining, mainly in the areas of planning and mining operations. He has been responsible for commissioning greenfield operations and also in consolidated businesses. His knowledge and career allowed him to work in both the state-owned industry (Codelco Divisions El Salvador and Gabriela Mistral) and the private sector (SCMMLCC Caserones, AMSA, and Glencore), holding executive positions and always aiming to ensure the safety of people and create shareholder value.',
-    'Directorio_Card_Alvaro_Ocupation' => 'DIRECTOR',
-    'Directorio_Card_Alvaro_Description' => 'Álvaro Bonich is a director of Sudmédica and founder of Propietario Feliz. He has over 20 years of experience in the financial market, risk management, corporate governance, and business development, participating in projects of national and international scope. He has led initiatives in financial advisory, real estate investment, and project structuring, also collaborating in financing and development processes for health professionals linked to Sudmédica. He is a Certified Public Accountant and Auditor from the University of Santiago de Chile and has specialization studies in Finance and Comprehensive Risk Management.',
-    'Directorio_Card_Fernando_Ocupation' => 'DIRECTOR',
-    'Directorio_Card_Fernando_aravena_Description' => 'Commercial Engineer from Universidad Andrés Bello, with a Diploma in Organizational Development and a specialized Diploma in Digital Innovation for Human Resources. He has more than 15 years of experience in People Management, Compensation, and Organizational Development in the health, education, and logistics sectors.
-                                                       He has developed his professional career in institutions such as RedInterclínica, Clínica Ciudad del Mar, Sociedad Educacional SIEL, and United Cargo Company, leading organizational transformation projects, performance evaluation, compensation, labor relations, and process modernization for workforces of over 1,200 employees.
-                                                       His experience combines strategic vision and execution capabilities, driving organizational efficiency, human talent development, and the creation of sustainable value for organizations.
-                                                       His background in strategic people management, cost control, and organizational development provides a comprehensive perspective focused on sustainable growth, corporate governance, and value creation for shareholders and stakeholders.',
+
+    /*
+    |--------------------------------------------------------------------------
+    | Sudmédica Board of Directors
+    |--------------------------------------------------------------------------
+    */
+
+    // Juan Carlos Castrillón Ferro
+
+    'Directorio_Card_Juan_Ocupation' => 'Engineer and MBA',
+
+    'Directorio_Card_Juan_Description' => 'Engineer and MBA with bootcamp training in the United States, Mexico, Colombia and Argentina, and more than 18 years of experience in business management, business development, and the design and implementation of commercial growth strategies throughout Latin America.<br><br>
+
+    He currently serves as Equity Commercial Director at Nuam, the holding company of the Santiago Stock Exchange, Lima Stock Exchange and Colombian Stock Exchange.<br><br>
+
+    His work focuses on business development through financing, education and ecosystem coordination for SMEs and startups, including SME and startup issuers, retail and institutional investors, and financial instruments such as debt, equities and convertible notes.',
+
+
+    // Boris Jofré Araya
+
+    'Directorio_Card_Boris_Ocupation' => 'Radiologist and Senior MBA',
+
+    'Directorio_Card_Boris_Description' => 'Senior MBA from ESE Business School, Universidad de los Andes. Subspecialty in Interventional Radiology from Hospital Clínico de la Universidad de Chile. Specialty in Radiology from Pontificia Universidad Católica de Chile. Medical Doctor from the Faculty of Medicine, Universidad de Chile.<br><br>
+
+    He currently works as a radiologist in the body imaging unit at Clínica Santa María and has provided medical services at leading healthcare institutions in Chile, including Bupa, Hospital DIPRECA, FALP, Clínica Dávila, Clínica INDISA, Clínica Tabancura, Clínica Vespucio and Hospital del Profesor, among others.<br><br>
+
+    He has extensive experience in medical services management, clinical unit development and healthcare projects.<br><br>
+
+    In the business sector, he is currently developing artificial intelligence, automation and digital transformation solutions for healthcare through TaxMed / MedTax AI.<br><br>
+
+    His professional profile combines active clinical experience, executive education, medical management and technological innovation.',
+
+
+    // Gonzalo Necochea Tobar
+
+    'Directorio_Card_Gonzalo_Ocupation' => 'Civil Metallurgical Engineer',
+
+    'Directorio_Card_Gonzalo_Description' => 'Civil Metallurgical Engineer with complementary studies in international trade.<br><br>
+
+    He currently serves as Operations Manager for the Clinical and Histopathology Laboratory at Labocenter S.A.<br><br>
+
+    His professional experience has focused on operations and laboratory management, particularly clinical laboratories, anatomical pathology, medical imaging, cardiology and endoscopy.<br><br>
+
+    His experience also includes the administration of dental units and medical practices, feasibility assessments for clinical units, commercialization of healthcare services, public and private healthcare service tenders, and feasibility studies for clinical and hospital equipment.',
+
     'Directorio_Card_VerMas' => 'See more...',
+
+    /*
+    |--------------------------------------------------------------------------
+    | Documents
+    |--------------------------------------------------------------------------
+    */
+
     'Documentos_Memoria_2024' => '2024 Report Pdf',
+
     'Documentos_Memoria_2025' => '2025 Report Pdf',
+
     'EEFF_Consolidado_Sudmedica_2025-2024' => 'Consolidated Financial Statements Sudmédica 2025-2024 Pdf',
+
     'Jea_RMSI2025' => 'Act 06/09/25',
+
     'Jea_RMSI' => 'Act 05/07/2025',
+
     'Documentos_Resumen_transacciones' => 'Related Party Transactions Summary (NCG501)',
+
     'Documentos_Operaciones_2024' => 'RELATED PARTY TRANSACTIONS REPORT 2024',
+
     'Resumen_transacciones' => 'Related Party Transactions Summary (NCG501)',
+
     'Primer_semestre_2025' => 'First Semester 2025',
+
     'Documentos_EEFF_Consolidado' => 'Consolidated Financial Statements Pdf',
+
     'Documentos_Memoria_2023' => '2023 Report Pdf',
+
     'Documentos_Descargar' => 'Download',
-    "volver_inicio"=> "Back to Home",
-    "sustentabilidad_title"=>"Health, Employment and Territory: Our Sustainable Commitment",
-    "sustentabilidad_column_01"=>"Our clinic project in Quillota has a useful life of 60 years and will create 350 new direct jobs (not including medical professionals). This means that an employee could easily work at our institution from the beginning of their career until retirement, which represents a high possibility of job stability. Furthermore, the clinic's operation will require many services that will be outsourced, benefiting the city's entrepreneurs and creating indirect sources of employment. <br><br>Quillota will have one of the three largest clinics in the Valparaíso Region, which will imply an increase in the appreciation of land and real estate in the city, a situation that has already been seen, especially in the entire area adjacent to the project, which has experienced sustained growth. <br><br>The building includes 73 medical offices, allowing it to serve approximately 2,628 users daily, with a potential for 840,000 visits per year.",
-    "sustentabilidad_column_02"=>"coming from different points in the Valparaíso Region and the closest cities in the Coquimbo Region. We expect a total turnover of 2 million people per year, including users, companions and beneficiaries of the clinical area, which will strengthen the city's tourism sector. <br><br>Without a doubt, Quillota will be one of the cities with the largest number of specialist and subspecialist doctors, allowing the middle-class population to opt for top-quality healthcare services at an affordable price. Another strength that allows the city to maintain its position in the current Quality of Life Ranking in the region, surpassed only by the commune of Concón and above that of Viña del Mar.",
-    "tasacion_urbana" => "Urban Appraisal Report Pdf",
-    "reporte_2025" => "2025 Report Pdf",
+
+    'volver_inicio' => 'Back to Home',
+
+    /*
+    |--------------------------------------------------------------------------
+    | Sustainability
+    |--------------------------------------------------------------------------
+    */
+
+    'sustentabilidad_title' => 'Health, Employment and Territory: Our Sustainable Commitment',
+
+    'sustentabilidad_column_01' => "Our clinic project in Quillota has a useful life of 60 years and will create 350 new direct jobs (not including medical professionals). This means that an employee could easily work at our institution from the beginning of their career until retirement, which represents a high possibility of job stability. Furthermore, the clinic's operation will require many services that will be outsourced, benefiting the city's entrepreneurs and creating indirect sources of employment. <br><br>Quillota will have one of the three largest clinics in the Valparaíso Region, which will imply an increase in the appreciation of land and real estate in the city, a situation that has already been seen, especially in the entire area adjacent to the project, which has experienced sustained growth. <br><br>The building includes 73 medical offices, allowing it to serve approximately 2,628 users daily, with a potential for 840,000 visits per year.",
+
+    'sustentabilidad_column_02' => "coming from different points in the Valparaíso Region and the closest cities in the Coquimbo Region. We expect a total turnover of 2 million people per year, including users, companions and beneficiaries of the clinical area, which will strengthen the city's tourism sector. <br><br>Without a doubt, Quillota will be one of the cities with the largest number of specialist and subspecialist doctors, allowing the middle-class population to opt for top-quality healthcare services at an affordable price. Another strength that allows the city to maintain its position in the current Quality of Life Ranking in the region, surpassed only by the commune of Concón and above that of Viña del Mar.",
+
+    /*
+    |--------------------------------------------------------------------------
+    | Other documents
+    |--------------------------------------------------------------------------
+    */
+
+    'tasacion_urbana' => 'Urban Appraisal Report Pdf',
+
+    'reporte_2025' => '2025 Report Pdf',
+
 ];
