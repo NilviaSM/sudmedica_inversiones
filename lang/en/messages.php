@@ -40,6 +40,7 @@ return [
     'Nosotros_Historia' => 'The creation of Sudmédica dates back to 2017, when <b>Surgeon Mauricio Cortés and Commercial Engineer César Mendoza</b> identified a growing lack of infrastructure in the health sector in regions of Chile and America. They proposed building a network of clinics, an idea they shared with <b>Industrial Civil Engineer Ian Couso</b> (with extensive experience in the real estate sector). In 2018, these three managing partners established the company <b>Sudmédica Quillota S.A.</b>',
 
     'Nosotros_Directorio' => 'Board of Directors',
+    'Nosotros_Postulantes_Directorio' => 'Candidates for the Board of Directors',
 
     'Nosotros_Equipo' => 'The Sudmédica team is made up of a multidisciplinary group of professionals, including industrial engineers, commercial engineers, doctors, architects, among others. The company supports its expansion through market studies that validate its ability to build in Chile and several countries in America.<br><br>
 
@@ -99,6 +100,24 @@ return [
     His professional experience has focused on operations and laboratory management, particularly clinical laboratories, anatomical pathology, medical imaging, cardiology and endoscopy.<br><br>
 
     His experience also includes the administration of dental units and medical practices, feasibility assessments for clinical units, commercialization of healthcare services, public and private healthcare service tenders, and feasibility studies for clinical and hospital equipment.',
+
+    // Rodrigo Antequera Iturralde
+
+    'Directorio_Card_Rodrigo_Ocupation' => 'Lawyer',
+
+    'Directorio_Card_Rodrigo_Description' => 'Lawyer, graduated from U.N.E.D. in Madrid, Spain, with complementary studies in Legal Protection of Consumers and Corporate Law (Complutense University of Madrid, Spain).<br><br>
+
+    His studies also include Mediation and Negotiation (Universidad Internacional SEK, Santiago, Chile); Theory of Contracts and Commercial Transactions, and Insolvency Law and Bankruptcy Proceedings (Complutense University of Madrid, Spain); and International Law (U.N.E.D. in Madrid, Spain).<br><br>
+
+    He currently works in independent legal practice in Chile, with national and international experience developed in the eurozone while based in Spain.',
+
+    // Pamela Frances Graham Bozzolo
+
+    'Directorio_Card_Pamela_Ocupation' => 'Medical Doctor, Anesthesiology Specialist',
+
+    'Directorio_Card_Pamela_Description' => 'Pamela Frances Graham Bozzolo is a medical doctor specializing in Anesthesiology, graduated from the University of Chile.<br><br>
+
+    Within the National Health Services System, she has distinguished herself as Medical Director and Deputy Medical Director of Hospital San Camilo in San Felipe, a high-complexity hospital with more than 236 beds.',
 
     'Directorio_Card_VerMas' => 'See more...',
 

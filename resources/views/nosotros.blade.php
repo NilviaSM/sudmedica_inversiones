@@ -50,6 +50,19 @@
                 'ocupacion' => 'messages.Directorio_Card_Gonzalo_Ocupation',
                 'descripcion' => 'messages.Directorio_Card_Gonzalo_Description',
             ],
+            [
+                'nombre' => 'Rodrigo Antequera Iturralde',
+                'imagen' => 'img/rodrigo_antequera.jpeg',
+                'ocupacion' => 'messages.Directorio_Card_Rodrigo_Ocupation',
+                'descripcion' => 'messages.Directorio_Card_Rodrigo_Description',
+            ],
+            [
+                'nombre' => 'Pamela Frances Graham Bozzolo',
+                'imagen' => 'img/pamela_graham.svg',
+                'ocupacion' => 'messages.Directorio_Card_Pamela_Ocupation',
+                'descripcion' => 'messages.Directorio_Card_Pamela_Description',
+            ],
+
         ];
     @endphp
 
@@ -60,7 +73,7 @@
         </p>
 
         <h1 class="directorio__titulo titulo container">
-            {{ __('messages.Nosotros_Directorio') }}
+            {{ __('messages.Nosotros_Postulantes_Directorio') }}
         </h1>
 
         <div class="directorio__cards cards">
@@ -417,6 +430,41 @@
                 right: 15px;
             }
 
+        }
+
+    
+        /* Legibilidad de los currículums */
+
+        .directorio__card .card__description {
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.6;
+            color: #263746;
+        }
+
+        #popup .popup__description {
+            font-family: Lato, sans-serif;
+            font-size: 20px;
+            font-weight: 400;
+            color: #263746;
+            line-height: 1.65;
+            text-align: left;
+            margin-top: 16px;
+            white-space: pre-line;
+            overflow-wrap: break-word;
+        }
+
+        #popup .popup__ocupation {
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 640px) {
+            #popup .popup__description {
+                font-size: 17px;
+                line-height: 1.65;
+            }
         }
 
     </style>

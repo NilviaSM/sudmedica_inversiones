@@ -40,6 +40,7 @@ return [
     'Nosotros_Historia' => 'La creación de Sudmédica se remonta al año 2017, cuando el <b>Médico Cirujano, Mauricio Cortés y el Ingeniero Comercial, César Mendoza</b>, detectaron una falta de infraestructura creciente del área salud en regiones de Chile y América, por lo que propusieron construir una red de clínicas, idea que compartieron con el <b>Ingeniero Civil Industrial Ian Couso</b> (con amplia experiencia en el sector inmobiliario). En el año 2018, estos tres socios gestores constituyen la sociedad <b>Sudmédica Quillota S.A.</b>',
 
     'Nosotros_Directorio' => 'Directorio',
+    'Nosotros_Postulantes_Directorio' => 'Postulantes a Directorio',
 
     'Nosotros_Equipo' => 'El equipo de Sudmédica está compuesto por un grupo multidisciplinario de profesionales, entre los que se incluyen ingenieros industriales, ingenieros comerciales, médicos, arquitectos, entre otros. La compañía respalda su expansión mediante estudios de mercado que avalan su capacidad para construir en Chile y en varios países de América.<br><br>
 
@@ -95,6 +96,24 @@ return [
     Actualmente se desempeña como Gerente de Operaciones Laboratorio Clínico y de Histopatología Labocenter S.A.<br><br>
 
     Su experiencia se ha desarrollado siempre en el área de las operaciones y laboratorios, principalmente en laboratorio clínico, anatomía patológica, imagenología, cardiología, endoscopía, además de administración de unidades de odontología, consultas médicas, validación de factibilidades de unidades clínicas, comercialización de servicios de salud, licitación de prestaciones a servicios del sistema de salud público y privado, validación de estudios de factibilidad para equipamientos de clínicas y hospitales.',
+
+    // Rodrigo Antequera Iturralde
+
+    'Directorio_Card_Rodrigo_Ocupation' => 'Abogado',
+
+    'Directorio_Card_Rodrigo_Description' => 'Abogado, titulado en la U.N.E.D. de Madrid, España, con estudios complementarios en Protección Jurídica de los Consumidores y Derecho Societario (Universidad Complutense de Madrid, España).<br><br>
+
+    Cuenta con estudios en Mediación y Negociación (Universidad Internacional SEK, Santiago, Chile); Teoría de los Contratos y los Actos de Comercio, y Derecho Concursal y Juicios de Quiebra (Universidad Complutense de Madrid, España); y Derecho Internacional (U.N.E.D. de Madrid, España).<br><br>
+
+    Actualmente se encuentra en ejercicio libre de la profesión en Chile, con experiencia nacional e internacional, desarrollada en la zona euro con base en España.',
+
+    // Pamela Frances Graham Bozzolo
+
+    'Directorio_Card_Pamela_Ocupation' => 'Médico cirujano, especialista en Anestesiología',
+
+    'Directorio_Card_Pamela_Description' => 'Pamela Frances Graham Bozzolo, médico cirujano con especialidad en Anestesiología, titulada en la Universidad de Chile.<br><br>
+
+    En establecimientos del Sistema Nacional de Servicios de Salud, ha tenido una destacada participación como directora médica y subdirectora médica del Hospital San Camilo de San Felipe, recinto de alta complejidad con más de 236 camas.',
 
     'Directorio_Card_VerMas' => 'Ver más...',
 
